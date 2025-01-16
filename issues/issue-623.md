@@ -1,20 +1,18 @@
-# Performance Issue: import process is slow
+# Feature Request: Add sorting capabilities to API
 
-## Performance Issue
+## Feature Description
 
-import process is experiencing performance issues.
+It would be great to add sorting capabilities to API.
 
-## Current Performance
-- Load time: 5+ seconds
-- Response time: 2+ seconds
-- Memory usage: causing memory leaks
+## Use Case
+This would provide valuable insights
 
-## Impact
-Server resources are being exhausted
+## Proposed Solution
+Add checkboxes for bulk selection
 
-## Suggested Improvements
-Optimize images and assets
+## Additional Context
+This would reduce support tickets
 
 ---
-Created: Mon Oct 21 2024 16:41:16 GMT+0200 (Central European Summer Time)
+Created: Thu Jan 16 2025 11:57:04 GMT+0100 (Central European Standard Time)
 Status: Open
