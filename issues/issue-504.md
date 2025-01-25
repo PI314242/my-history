@@ -1,18 +1,20 @@
-# Feature Request: Add export feature to search results
+# Performance Issue: user dashboard is slow
 
-## Feature Description
+## Performance Issue
 
-It would be great to add export feature to search results.
+user dashboard is experiencing performance issues.
 
-## Use Case
-This would allow users to backup their data
+## Current Performance
+- Load time: 15+ seconds
+- Response time: 1+ minute
+- Memory usage: 8GB+
 
-## Proposed Solution
-Add import functionality with validation
+## Impact
+Other services are being affected
 
-## Additional Context
-This is a commonly requested feature by our users
+## Suggested Improvements
+Implement progressive loading
 
 ---
-Created: Tue Oct 08 2024 13:51:20 GMT+0200 (Central European Summer Time)
+Created: Sat Jan 25 2025 09:21:15 GMT+0100 (Central European Standard Time)
 Status: Open
