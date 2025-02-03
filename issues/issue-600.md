@@ -1,18 +1,20 @@
-# Feature Request: Add performance optimization to profile page
+# Performance Issue: report generation is slow
 
-## Feature Description
+## Performance Issue
 
-It would be great to add performance optimization to profile page.
+report generation is experiencing performance issues.
 
-## Use Case
-This would streamline data migration processes
+## Current Performance
+- Load time: 5+ minutes
+- Response time: 30+ seconds
+- Memory usage: 1GB+
 
-## Proposed Solution
-Implement a theme toggle in the settings
+## Impact
+System stability is compromised
 
-## Additional Context
-This would help with user onboarding
+## Suggested Improvements
+Add pagination
 
 ---
-Created: Wed Jan 29 2025 17:20:56 GMT+0100 (Central European Standard Time)
+Created: Mon Feb 03 2025 10:44:08 GMT+0100 (Central European Standard Time)
 Status: Open
