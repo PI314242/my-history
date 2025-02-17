@@ -1,25 +1,18 @@
-# Bug: dashboard not working properly
+# Feature Request: Add offline support to data table
 
-## Description
+## Feature Description
 
-dashboard is not functioning as expected.
+It would be great to add offline support to data table.
 
-## Steps to Reproduce
-1. Navigate to dashboard
-2. Try to upload a file
-3. Observe the issue
+## Use Case
+This would improve overall performance
 
-## Expected Behavior
-dashboard should return cached data.
+## Proposed Solution
+Add ARIA labels and keyboard navigation
 
-## Actual Behavior
-dashboard shows no results.
-
-## Environment
-- OS: Windows 10
-- Browser: Edge 96
-- Version: v2.2.0
+## Additional Context
+This would improve accessibility compliance
 
 ---
-Created: Tue Oct 29 2024 17:46:27 GMT+0100 (Central European Standard Time)
+Created: Mon Feb 17 2025 14:04:12 GMT+0100 (Central European Standard Time)
 Status: Open
