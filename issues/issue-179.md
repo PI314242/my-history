@@ -1,18 +1,20 @@
-# Feature Request: Add real-time updates to file manager
+# Performance Issue: file upload is slow
 
-## Feature Description
+## Performance Issue
 
-It would be great to add real-time updates to file manager.
+file upload is experiencing performance issues.
 
-## Use Case
-This would help users find content more efficiently
+## Current Performance
+- Load time: 30+ seconds
+- Response time: 2+ seconds
+- Memory usage: 1GB+
 
-## Proposed Solution
-Add export buttons with multiple format options
+## Impact
+Support tickets are increasing
 
-## Additional Context
-This would reduce user frustration
+## Suggested Improvements
+Add pagination
 
 ---
-Created: Thu Nov 14 2024 13:40:41 GMT+0100 (Central European Standard Time)
+Created: Sun Mar 02 2025 16:05:17 GMT+0100 (Central European Standard Time)
 Status: Open
