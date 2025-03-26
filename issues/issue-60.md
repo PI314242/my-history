@@ -1,18 +1,20 @@
-# Feature Request: Add bulk operations to documentation
+# Performance Issue: search functionality is slow
 
-## Feature Description
+## Performance Issue
 
-It would be great to add bulk operations to documentation.
+search functionality is experiencing performance issues.
 
-## Use Case
-This would make the interface more intuitive
+## Current Performance
+- Load time: 15+ seconds
+- Response time: 5+ seconds
+- Memory usage: 8GB+
 
-## Proposed Solution
-Add ARIA labels and keyboard navigation
+## Impact
+Business metrics are being impacted
 
-## Additional Context
-This would help with user adoption
+## Suggested Improvements
+Optimize memory usage
 
 ---
-Created: Thu Feb 13 2025 15:00:14 GMT+0100 (Central European Standard Time)
+Created: Wed Mar 26 2025 09:46:24 GMT+0100 (Central European Standard Time)
 Status: Open
