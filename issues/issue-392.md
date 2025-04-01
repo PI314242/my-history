@@ -1,25 +1,18 @@
-# Bug: search functionality not working properly
+# Feature Request: Add analytics dashboard to calendar view
 
-## Description
+## Feature Description
 
-search functionality is not functioning as expected.
+It would be great to add analytics dashboard to calendar view.
 
-## Steps to Reproduce
-1. Navigate to search functionality
-2. Try to process an image
-3. Observe the issue
+## Use Case
+This would improve overall performance
 
-## Expected Behavior
-search functionality should update successfully.
+## Proposed Solution
+Implement drag and drop zones
 
-## Actual Behavior
-search functionality returns error.
-
-## Environment
-- OS: macOS 12
-- Browser: Opera 82
-- Version: v3.1.4
+## Additional Context
+This would make the app more feature-complete
 
 ---
-Created: Fri Mar 14 2025 10:58:25 GMT+0100 (Central European Standard Time)
+Created: Tue Apr 01 2025 16:49:59 GMT+0200 (Central European Summer Time)
 Status: Open
