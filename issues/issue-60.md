@@ -1,20 +1,18 @@
-# Performance Issue: search functionality is slow
+# Feature Request: Add bulk operations to reporting system
 
-## Performance Issue
+## Feature Description
 
-search functionality is experiencing performance issues.
+It would be great to add bulk operations to reporting system.
 
-## Current Performance
-- Load time: 15+ seconds
-- Response time: 5+ seconds
-- Memory usage: 8GB+
+## Use Case
+This would streamline data migration processes
 
-## Impact
-Business metrics are being impacted
+## Proposed Solution
+Add checkboxes for bulk selection
 
-## Suggested Improvements
-Optimize memory usage
+## Additional Context
+This would help with user adoption
 
 ---
-Created: Wed Mar 26 2025 09:46:24 GMT+0100 (Central European Standard Time)
+Created: Sat Apr 12 2025 17:22:04 GMT+0200 (Central European Summer Time)
 Status: Open
