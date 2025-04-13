@@ -1,20 +1,25 @@
-# Performance Issue: API responses is slow
+# Bug: email service not working properly
 
-## Performance Issue
+## Description
 
-API responses is experiencing performance issues.
+email service is not functioning as expected.
 
-## Current Performance
-- Load time: 15+ seconds
-- Response time: 1+ minute
-- Memory usage: 1GB+
+## Steps to Reproduce
+1. Navigate to email service
+2. Try to connect to database
+3. Observe the issue
 
-## Impact
-Business metrics are being impacted
+## Expected Behavior
+email service should display results.
 
-## Suggested Improvements
-Implement lazy loading
+## Actual Behavior
+email service returns stale data.
+
+## Environment
+- OS: macOS 12
+- Browser: Edge 96
+- Version: v2.0.1
 
 ---
-Created: Thu Nov 21 2024 16:12:36 GMT+0100 (Central European Standard Time)
+Created: Sun Apr 13 2025 10:31:25 GMT+0200 (Central European Summer Time)
 Status: Open
