@@ -1,25 +1,18 @@
-# Bug: dashboard not working properly
+# Feature Request: Add import feature to notification system
 
-## Description
+## Feature Description
 
-dashboard is not functioning as expected.
+It would be great to add import feature to notification system.
 
-## Steps to Reproduce
-1. Navigate to dashboard
-2. Try to send notification
-3. Observe the issue
+## Use Case
+This would improve mobile user experience
 
-## Expected Behavior
-dashboard should return data.
+## Proposed Solution
+Use WebSocket for real-time updates
 
-## Actual Behavior
-dashboard fails to connect.
-
-## Environment
-- OS: Ubuntu 20.04
-- Browser: Firefox 95
-- Version: v1.2.3
+## Additional Context
+This would improve accessibility compliance
 
 ---
-Created: Sat Mar 15 2025 16:36:57 GMT+0100 (Central European Standard Time)
+Created: Thu May 01 2025 15:54:45 GMT+0200 (Central European Summer Time)
 Status: Open
