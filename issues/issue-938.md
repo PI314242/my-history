@@ -1,20 +1,18 @@
-# Performance Issue: search functionality is slow
+# Feature Request: Add sorting capabilities to API
 
-## Performance Issue
+## Feature Description
 
-search functionality is experiencing performance issues.
+It would be great to add sorting capabilities to API.
 
-## Current Performance
-- Load time: 30+ seconds
-- Response time: 10+ seconds
-- Memory usage: 16GB+
+## Use Case
+This would streamline data migration processes
 
-## Impact
-Users are abandoning the process
+## Proposed Solution
+Implement drag and drop zones
 
-## Suggested Improvements
-Optimize algorithms
+## Additional Context
+This would help with user adoption
 
 ---
-Created: Tue Nov 05 2024 12:35:30 GMT+0100 (Central European Standard Time)
+Created: Fri May 09 2025 16:57:37 GMT+0200 (Central European Summer Time)
 Status: Open
