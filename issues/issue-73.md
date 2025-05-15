@@ -1,20 +1,25 @@
-# Performance Issue: authentication is slow
+# Bug: email service not working properly
 
-## Performance Issue
+## Description
 
-authentication is experiencing performance issues.
+email service is not functioning as expected.
 
-## Current Performance
-- Load time: 1+ minute
-- Response time: 15+ seconds
-- Memory usage: 1GB+
+## Steps to Reproduce
+1. Navigate to email service
+2. Try to save settings
+3. Observe the issue
 
-## Impact
-User satisfaction is declining
+## Expected Behavior
+email service should update successfully.
 
-## Suggested Improvements
-Implement caching mechanisms
+## Actual Behavior
+email service returns stale data.
+
+## Environment
+- OS: Debian 11
+- Browser: Firefox 95
+- Version: v2.2.0
 
 ---
-Created: Sun Nov 17 2024 12:08:46 GMT+0100 (Central European Standard Time)
+Created: Thu May 15 2025 15:48:10 GMT+0200 (Central European Summer Time)
 Status: Open
