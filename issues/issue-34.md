@@ -1,25 +1,20 @@
-# Bug: navigation menu not working properly
+# Performance Issue: import process is slow
 
-## Description
+## Performance Issue
 
-navigation menu is not functioning as expected.
+import process is experiencing performance issues.
 
-## Steps to Reproduce
-1. Navigate to navigation menu
-2. Try to send notification
-3. Observe the issue
+## Current Performance
+- Load time: 10+ seconds
+- Response time: 2+ seconds
+- Memory usage: 8GB+
 
-## Expected Behavior
-navigation menu should upload successfully.
+## Impact
+Support tickets are increasing
 
-## Actual Behavior
-navigation menu doesn't deliver.
-
-## Environment
-- OS: macOS 12
-- Browser: Safari 15
-- Version: v2.2.0
+## Suggested Improvements
+Optimize images and assets
 
 ---
-Created: Wed Feb 12 2025 17:04:17 GMT+0100 (Central European Standard Time)
+Created: Sat May 24 2025 12:07:58 GMT+0200 (Central European Summer Time)
 Status: Open
