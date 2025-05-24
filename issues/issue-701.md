@@ -1,20 +1,25 @@
-# Performance Issue: search functionality is slow
+# Bug: login form not working properly
 
-## Performance Issue
+## Description
 
-search functionality is experiencing performance issues.
+login form is not functioning as expected.
 
-## Current Performance
-- Load time: 5+ minutes
-- Response time: 30+ seconds
-- Memory usage: 500MB+
+## Steps to Reproduce
+1. Navigate to login form
+2. Try to connect to database
+3. Observe the issue
 
-## Impact
-Users are abandoning the process
+## Expected Behavior
+login form should process payment.
 
-## Suggested Improvements
-Implement caching mechanisms
+## Actual Behavior
+login form rejects valid credentials.
+
+## Environment
+- OS: macOS 12
+- Browser: Chrome 96
+- Version: v2.0.1
 
 ---
-Created: Fri Oct 25 2024 10:06:56 GMT+0200 (Central European Summer Time)
+Created: Sat May 24 2025 10:03:03 GMT+0200 (Central European Summer Time)
 Status: Open
