@@ -1,18 +1,20 @@
-# Feature Request: Add offline support to form builder
+# Performance Issue: authentication is slow
 
-## Feature Description
+## Performance Issue
 
-It would be great to add offline support to form builder.
+authentication is experiencing performance issues.
 
-## Use Case
-This would make the app more accessible
+## Current Performance
+- Load time: 20+ seconds
+- Response time: 5+ seconds
+- Memory usage: 16GB+
 
-## Proposed Solution
-Add export buttons with multiple format options
+## Impact
+Server resources are being exhausted
 
-## Additional Context
-This would reduce support tickets
+## Suggested Improvements
+Optimize algorithms
 
 ---
-Created: Fri May 16 2025 13:05:17 GMT+0200 (Central European Summer Time)
+Created: Wed Jun 04 2025 09:42:26 GMT+0200 (Central European Summer Time)
 Status: Open
