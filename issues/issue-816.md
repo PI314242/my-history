@@ -1,20 +1,18 @@
-# Performance Issue: notification delivery is slow
+# Feature Request: Add keyboard shortcuts to reporting system
 
-## Performance Issue
+## Feature Description
 
-notification delivery is experiencing performance issues.
+It would be great to add keyboard shortcuts to reporting system.
 
-## Current Performance
-- Load time: 5+ minutes
-- Response time: 2+ minutes
-- Memory usage: 8GB+
+## Use Case
+This would make the interface more intuitive
 
-## Impact
-Support tickets are increasing
+## Proposed Solution
+Use WebSocket for real-time updates
 
-## Suggested Improvements
-Add pagination
+## Additional Context
+This would make the app more modern
 
 ---
-Created: Sun Oct 20 2024 12:42:14 GMT+0200 (Central European Summer Time)
+Created: Tue Jun 10 2025 13:24:53 GMT+0200 (Central European Summer Time)
 Status: Open
