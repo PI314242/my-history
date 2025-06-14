@@ -1,25 +1,25 @@
-# Bug: dashboard not working properly
+# Bug: navigation menu not working properly
 
 ## Description
 
-dashboard is not functioning as expected.
+navigation menu is not functioning as expected.
 
 ## Steps to Reproduce
-1. Navigate to dashboard
-2. Try to connect to database
+1. Navigate to navigation menu
+2. Try to submit the form
 3. Observe the issue
 
 ## Expected Behavior
-dashboard should send successfully.
+navigation menu should deliver notification.
 
 ## Actual Behavior
-dashboard returns error.
+navigation menu doesn't update.
 
 ## Environment
 - OS: CentOS 8
-- Browser: Chrome 96
+- Browser: Firefox 95
 - Version: v2.0.1
 
 ---
-Created: Sat Nov 02 2024 11:41:24 GMT+0100 (Central European Standard Time)
+Created: Sat Jun 14 2025 14:03:54 GMT+0200 (Central European Summer Time)
 Status: Open
