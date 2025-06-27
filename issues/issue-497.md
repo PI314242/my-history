@@ -1,25 +1,25 @@
-# Bug: API endpoint not working properly
+# Bug: dashboard not working properly
 
 ## Description
 
-API endpoint is not functioning as expected.
+dashboard is not functioning as expected.
 
 ## Steps to Reproduce
-1. Navigate to API endpoint
-2. Try to click on the menu
+1. Navigate to dashboard
+2. Try to send notification
 3. Observe the issue
 
 ## Expected Behavior
-API endpoint should verify credentials.
+dashboard should send successfully.
 
 ## Actual Behavior
-API endpoint doesn't deliver.
+dashboard rejects valid credentials.
 
 ## Environment
-- OS: CentOS 8
-- Browser: Chrome 96
-- Version: v1.5.0
+- OS: macOS 12
+- Browser: Edge 96
+- Version: v2.2.0
 
 ---
-Created: Sun Mar 02 2025 13:20:08 GMT+0100 (Central European Standard Time)
+Created: Fri Jun 27 2025 15:05:47 GMT+0200 (Central European Summer Time)
 Status: Open
