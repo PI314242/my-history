@@ -1,20 +1,18 @@
-# Performance Issue: notification delivery is slow
+# Feature Request: Add import feature to settings page
 
-## Performance Issue
+## Feature Description
 
-notification delivery is experiencing performance issues.
+It would be great to add import feature to settings page.
 
-## Current Performance
-- Load time: 30+ seconds
-- Response time: 10+ seconds
-- Memory usage: 1GB+
+## Use Case
+This would allow users to backup their data
 
-## Impact
-Users are abandoning the process
+## Proposed Solution
+Add a search bar with filtering options
 
-## Suggested Improvements
-Optimize algorithms
+## Additional Context
+This would make the app more professional
 
 ---
-Created: Tue Nov 19 2024 13:09:14 GMT+0100 (Central European Standard Time)
+Created: Sat Jun 28 2025 09:14:49 GMT+0200 (Central European Summer Time)
 Status: Open
