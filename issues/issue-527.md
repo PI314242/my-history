@@ -1,20 +1,18 @@
-# Performance Issue: export functionality is slow
+# Feature Request: Add keyboard shortcuts to data table
 
-## Performance Issue
+## Feature Description
 
-export functionality is experiencing performance issues.
+It would be great to add keyboard shortcuts to data table.
 
-## Current Performance
-- Load time: 10+ seconds
-- Response time: 2+ minutes
-- Memory usage: 1GB+
+## Use Case
+This would provide real-time collaboration
 
-## Impact
-System stability is compromised
+## Proposed Solution
+Implement lazy loading and caching
 
-## Suggested Improvements
-Implement progressive loading
+## Additional Context
+This would reduce user frustration
 
 ---
-Created: Mon Jul 07 2025 12:04:07 GMT+0200 (Central European Summer Time)
+Created: Tue Jul 15 2025 14:25:33 GMT+0200 (Central European Summer Time)
 Status: Open
