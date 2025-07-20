@@ -1,20 +1,25 @@
-# Performance Issue: notification delivery is slow
+# Bug: search functionality not working properly
 
-## Performance Issue
+## Description
 
-notification delivery is experiencing performance issues.
+search functionality is not functioning as expected.
 
-## Current Performance
-- Load time: 20+ seconds
-- Response time: 5+ seconds
-- Memory usage: causing memory leaks
+## Steps to Reproduce
+1. Navigate to search functionality
+2. Try to process an image
+3. Observe the issue
 
-## Impact
-Users are abandoning the process
+## Expected Behavior
+search functionality should save changes.
 
-## Suggested Improvements
-Add performance monitoring
+## Actual Behavior
+search functionality fails to upload.
+
+## Environment
+- OS: Debian 11
+- Browser: Edge 96
+- Version: v1.5.0
 
 ---
-Created: Wed Oct 30 2024 14:27:29 GMT+0100 (Central European Standard Time)
+Created: Sun Jul 20 2025 16:20:10 GMT+0200 (Central European Summer Time)
 Status: Open
