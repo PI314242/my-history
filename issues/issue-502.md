@@ -1,18 +1,25 @@
-# Feature Request: Add bulk operations to form builder
+# Bug: navigation menu not working properly
 
-## Feature Description
+## Description
 
-It would be great to add bulk operations to form builder.
+navigation menu is not functioning as expected.
 
-## Use Case
-This would help users find content more efficiently
+## Steps to Reproduce
+1. Navigate to navigation menu
+2. Try to update profile
+3. Observe the issue
 
-## Proposed Solution
-Add charts and metrics visualization
+## Expected Behavior
+navigation menu should upload successfully.
 
-## Additional Context
-This is a commonly requested feature by our users
+## Actual Behavior
+navigation menu doesn't update.
+
+## Environment
+- OS: Debian 11
+- Browser: Opera 82
+- Version: v3.1.4
 
 ---
-Created: Thu Apr 17 2025 15:50:07 GMT+0200 (Central European Summer Time)
+Created: Wed Jul 30 2025 09:18:44 GMT+0200 (Central European Summer Time)
 Status: Open
