@@ -1,20 +1,25 @@
-# Performance Issue: cache operations is slow
+# Bug: image processing not working properly
 
-## Performance Issue
+## Description
 
-cache operations is experiencing performance issues.
+image processing is not functioning as expected.
 
-## Current Performance
-- Load time: 5+ seconds
-- Response time: 1+ minute
-- Memory usage: 4GB+
+## Steps to Reproduce
+1. Navigate to image processing
+2. Try to send notification
+3. Observe the issue
 
-## Impact
-Users are abandoning the process
+## Expected Behavior
+image processing should send successfully.
 
-## Suggested Improvements
-Optimize images and assets
+## Actual Behavior
+image processing doesn't save.
+
+## Environment
+- OS: CentOS 8
+- Browser: Chrome 96
+- Version: v2.2.0
 
 ---
-Created: Thu Jan 23 2025 10:10:10 GMT+0100 (Central European Standard Time)
+Created: Sun Aug 10 2025 10:37:09 GMT+0200 (Central European Summer Time)
 Status: Open
