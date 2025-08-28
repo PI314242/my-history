@@ -1,18 +1,25 @@
-# Feature Request: Add accessibility features to documentation
+# Bug: login form not working properly
 
-## Feature Description
+## Description
 
-It would be great to add accessibility features to documentation.
+login form is not functioning as expected.
 
-## Use Case
-This would allow users to backup their data
+## Steps to Reproduce
+1. Navigate to login form
+2. Try to send an email
+3. Observe the issue
 
-## Proposed Solution
-Add checkboxes for bulk selection
+## Expected Behavior
+login form should process correctly.
 
-## Additional Context
-This would make the app more modern
+## Actual Behavior
+login form rejects valid credentials.
+
+## Environment
+- OS: Debian 11
+- Browser: Safari 15
+- Version: v1.5.0
 
 ---
-Created: Wed Sep 25 2024 17:36:45 GMT+0200 (Central European Summer Time)
+Created: Thu Aug 28 2025 17:07:19 GMT+0200 (Central European Summer Time)
 Status: Open
