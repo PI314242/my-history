@@ -1,18 +1,18 @@
-# Feature Request: Add filtering options to the main interface
+# Feature Request: Add sorting capabilities to form builder
 
 ## Feature Description
 
-It would be great to add filtering options to the main interface.
+It would be great to add sorting capabilities to form builder.
 
 ## Use Case
-This would improve overall performance
+This would improve productivity for power users
 
 ## Proposed Solution
-Add export buttons with multiple format options
+Add column sorting with indicators
 
 ## Additional Context
-This would make the app more modern
+This would improve workflow efficiency
 
 ---
-Created: Sat Feb 08 2025 13:57:05 GMT+0100 (Central European Standard Time)
+Created: Mon Sep 01 2025 09:44:17 GMT+0200 (Central European Summer Time)
 Status: Open
